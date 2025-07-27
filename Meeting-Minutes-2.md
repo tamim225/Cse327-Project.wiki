@@ -1,5 +1,5 @@
 ## Date, Time and Location
-`July 21, 2025`; `11:00 - 11:15pm`; `Discord`
+`July 21, 2025`; `11:00 - 11:15 pm`; `Discord`
 ## Attendees
 `Sabbir Hossain Tamim`, `Md Fazle Rabby`, `Md Sabbir Hoshen Khan`, `Tanjim Salam`
 ## Decisions
