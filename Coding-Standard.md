@@ -1,1 +1,1 @@
-#REDIRECT [[resources/Coding Standards.pdf]]
+#REDIRECT [[(https://github.com/tamim225/Cse327-Project/blob/main/resources/Coding%20Standards.pdf)]]
