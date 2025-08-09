@@ -1,0 +1,1 @@
+#REDIRECT [[resources/Coding Standards.pdf]]
